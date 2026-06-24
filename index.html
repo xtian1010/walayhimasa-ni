@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAG INOM NATA 🍻</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 🍺 Beer Envelope -->
+    <div class="envelope-wrapper">
+        <div class="beer-envelope" id="envelope">
+            <div class="beer-icon">🍺</div>
+            <h2>MAG INOM ME</h2>
+            <p>Tap to open</p>
+        </div>
+    </div>
+
+    <!-- 🍻 Main Story -->
+    <div class="story" id="story">
+
+        <h1>🍻 MAG INOM NATA 🍻</h1>
+
+        <p class="intro">
+            “BAYE? Problema? AYAW NA NA. TAGAY TA!” 😂
+        </p>
+
+        <!-- 📸 SLIDER (ADD MORE PICTURES HERE) -->
+        <div class="slider-container">
+            <div class="slider">
+
+                <!-- 👉 ADD YOUR PICTURES HERE -->
+                <img src="https://img.lazcdn.com/g/p/8d8888bea22e5206eaf42d48bb55b2e2.jpg_720x720q80.jpg" class="slide">
+                <img src="https://goldenfusion.marikina-market.com/wp-content/uploads/2020/12/rh.png" class="slide">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8IyG5GevUqQZ0fK1yPPzLFsUjt4PGuHDIWdYMSqfmj5qM-DdcJg_WtDI4&s=10" class="slide">
+
+            </div>
+
+            <button class="prev-btn" onclick="prevSlide()">❮</button>
+            <button class="next-btn" onclick="nextSlide()">❯</button>
+        </div>
+
+        <!-- 🍻 Question -->
+        <div class="question-box">
+            <p>🍻 MAG INOM TA LATER?</p>
+
+            <button class="yes-btn" id="yes-btn" onclick="onYesClick()">
+                OO 🍻
+            </button>
+
+            <button class="no-btn" id="no-btn" onclick="onNoClick()">
+                DILI 😆
+            </button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
